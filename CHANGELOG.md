@@ -7,6 +7,26 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Four advisories in the runtime dependency tree are closed with `overrides`: `cross-spawn` 7.0.6
+  to 7.1.2 (critical, argument injection on Windows), `ws` 8.22.1 to 8.23.1 (high, memory
+  exhaustion via automatic pong responses), `minimatch` 10.2.5 and 11.0.5 to 11.0.10 (high,
+  quadratic compile time and globparts amplification), and `glob` 14.0.4 to 14.0.7 (moderate,
+  `ignore` pattern limits). `npm audit --omit=dev --audit-level=high` reports no remaining
+  critical or high advisory other than the one below.
+- `@opencode/plugin` to 2.4.5 and `@opencode-ai/plugin` to 1.19.6, the versions the suite was
+  verified against.
+
+### Known remaining
+
+- `tar` 7.5.x carries open advisories (high). Its only patched release is 8.x, and forcing it
+  breaks `pacote`, which `@opencode/util` uses at runtime: `pacote.extract()` fails with
+  `this.dest.on is not a function`. The advisory therefore stays until the OpenCode SDK moves to
+  tar 8, and the override is deliberately absent rather than shipped and broken. Verified: with
+  the range forced, the full suite still passed and only the extract path failed, which is why the
+  full suite is not enough to accept it.
+
 ## [0.5.2] - 2026-10-30
 
 ### Documented
