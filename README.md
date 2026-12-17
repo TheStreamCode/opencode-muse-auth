@@ -162,6 +162,13 @@ Usage questions belong in GitHub Discussions; reproducible defects in GitHub Iss
 bug report form. See [SUPPORT.md](SUPPORT.md). Problems in opencode or Meta belong to their
 respective projects.
 
+## Other Muse Code integrations
+
+The same subscription sign-in is also available in
+[Muse Code for DeepSeek Harness](https://github.com/TheStreamCode/dsh-muse-code),
+[Muse Spark for Hermes Agent](https://github.com/TheStreamCode/hermes-muse-code) and
+[Muse Spark for OpenClaw](https://github.com/TheStreamCode/openclaw-muse-code).
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Pull requests must pass the required CI checks.
