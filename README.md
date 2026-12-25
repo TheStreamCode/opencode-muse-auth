@@ -38,9 +38,6 @@ Add the plugin to `opencode.json`; opencode installs it from npm:
 4. Select a `muse-*` model from the `meta` provider, for example `meta/muse-spark-1.3`.
    Inference goes through the local adapter on the V2 plugin API.
 
-The plugin mints a stable, account-bound inference key for opencode; the OAuth access token
-stays in memory and is never written to disk.
-
 ## Features
 
 - Registers an `auth` hook for the built-in `meta` provider (no separate provider id to
@@ -147,7 +144,7 @@ has no key. Delete the file when migrating to V2 storage.
 ```bash
 git clone https://github.com/TheStreamCode/opencode-muse-auth.git
 cd opencode-muse-auth
-npm install
+npm ci
 npm run build
 npm test
 ```
@@ -162,20 +159,14 @@ Usage questions belong in GitHub Discussions; reproducible defects in GitHub Iss
 bug report form. See [SUPPORT.md](SUPPORT.md). Problems in opencode or Meta belong to their
 respective projects.
 
-## Other Muse Code integrations
-
-The same subscription sign-in is also available in
-[Muse Code for DeepSeek Harness](https://github.com/TheStreamCode/dsh-muse-code),
-[Muse Spark for Hermes Agent](https://github.com/TheStreamCode/hermes-muse-code) and
-[Muse Spark for OpenClaw](https://github.com/TheStreamCode/openclaw-muse-code).
-
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Pull requests must pass the required CI checks.
 
 ## License
 
-MIT — see [`LICENSE`](LICENSE). The software is provided "as is"; see
+MIT — see [`LICENSE`](LICENSE). Third-party marks are listed in
+[`TRADEMARKS.md`](TRADEMARKS.md). The software is provided "as is"; see
 [DISCLAIMER.md](DISCLAIMER.md) for the risk notice and liability terms.
 
 ---
